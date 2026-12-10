@@ -53,4 +53,4 @@ This extension is not yet available through the extension manager.
 
 ## License
 
-This package is licensed under the [MIT License](LICENSE.md).
+This package is licensed under the [MIT License](https://opensource.org).
