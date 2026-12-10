@@ -48,13 +48,13 @@ To build a VSIX from source, install Node.js and npm compatible with
 `@vscode/vsce` (WSL makes it easy), then run from the repository root:
 
 ```shell
-npx @vscode/vsce package --out smartbasic-0.0.2.vsix
+npx @vscode/vsce package --out smartbasic-x.x.x.vsix
 ```
 
 Install and verify registration with the VS Code CLI:
 
 ```shell
-$ code --install-extension smartbasic-0.0.2.vsix
+$ code --install-extension smartbasic-x.x.x.vsix
 $ code --list-extensions --show-versions
 ```
 
