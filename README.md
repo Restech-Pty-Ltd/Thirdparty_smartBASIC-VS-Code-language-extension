@@ -51,7 +51,14 @@ To build a VSIX from source, install Node.js and npm compatible with
 npx @vscode/vsce package --out smartbasic-0.0.2.vsix
 ```
 
-The list should include `lairdconnectivity.smartbasic@0.0.2`. In the Extensions
+Install and verify registration with the VS Code CLI:
+
+```shell
+$ code --install-extension smartbasic-0.0.2.vsix
+$ code --list-extensions --show-versions
+```
+
+The list should include `lairdcp.smartbasic@0.0.3`. In the Extensions
 panel, search for `@installed smartbasic`. If necessary, run **Developer: Reload
 Window** after installation.
 
