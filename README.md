@@ -40,12 +40,24 @@ SmartBASIC files are usually given names with suffix .sb or .sblib. This languag
 
 ## Manual Installation
 
-Place the full folder cloned from this repository in the VS Code extensions folder at
+Install a packaged `.vsix` using **Extensions: Install from VSIX...** in the
+Command Palette. This registers the extension in the current VS Code profile.
+Marketplace publication is not required.
 
-* Windows: %USERPROFILE%\\.vscode\\extensions
-* MaxOS/Linux: ~/.vscode/extensions
+To build a VSIX from source, install Node.js and npm compatible with
+`@vscode/vsce` (WSL makes it easy), then run from the repository root:
 
-Might require a restart of VS Code.
+```shell
+npx @vscode/vsce package --out smartbasic-0.0.2.vsix
+```
+
+The list should include `lairdconnectivity.smartbasic@0.0.2`. In the Extensions
+panel, search for `@installed smartbasic`. If necessary, run **Developer: Reload
+Window** after installation.
+
+Extensions are profile-specific. For a named profile, add `--profile "Profile Name"`
+to both CLI commands, or install from VSIX in a window using that profile.
+
 
 ## Install with Extension Manager
 
@@ -53,4 +65,4 @@ This extension is not yet available through the extension manager.
 
 ## License
 
-This package is licensed under the [MIT License](LICENSE.md).
+This package is licensed under the [MIT License](https://opensource.org).
